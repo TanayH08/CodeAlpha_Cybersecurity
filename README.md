@@ -372,7 +372,7 @@ certification of application security.
  Reflected XSS: the same payload displayed as text on the secure  page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/0474c9ea1ef7cbfc8318ae2f13610df64c9bfac8/T3_XSS_Secure.png)
 
 
-- IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt] ()
+- IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt] (https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7ee1c0df72d495913b1d801329b7392b727ab487/T3_IDOR_Vulnerable_Bob.png)
      
  IDOR: secure route returning HTTP 403 Forbidden. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/3d777b3f7ad3af82d722b15e535f195f680f6599/T3_IDOR_Secure_Bob.png)
 
