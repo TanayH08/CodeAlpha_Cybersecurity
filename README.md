@@ -357,17 +357,15 @@ certification of application security.
 
 ## Appendix A: Evidence Checklist
 
-Before submitting the report, add genuine screenshots from your own
-local lab. Do not fabricate or recreate evidence.
 
 -   **Evidence** 
       - SQL Injection: vulnerable search showing all four sample
     products after the test input. ![imag alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/57303bbb04e5993035abf9ccac7a1d5c101cf56c/T3_SQLi_Vulnerable_Injection.png)
       - SQL Injection: secure search showing no matching products for
     the same input. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/c084b36e0c6e44024a37691d04ad132e3ee1380b/T3_SQLi_Secure_Injection.png)
--   **Evidence** Reflected XSS: harmless alert appearing on the vulnerable page.
+-   **Evidence** Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7abe22259c27a1c81c5966c9e2998a0f321f8d3c/T3_XSS_Vulnerable.png)
 -   **Evidence** Reflected XSS: the same payload displayed as text on the secure
-    page.
+    page. 
 -   **Evidence** IDOR: second dummy account viewing the first account's profile
     through the vulnerable route.
 -   **Evidence** IDOR: secure route returning HTTP 403 Forbidden.
