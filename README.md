@@ -374,7 +374,7 @@ certification of application security.
 
 - IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt] ()
      
- IDOR: secure route returning HTTP 403 Forbidden. ![image alt]()
+ IDOR: secure route returning HTTP 403 Forbidden. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/3d777b3f7ad3af82d722b15e535f195f680f6599/T3_IDOR_Secure_Bob.png)
 
 
 - API IDOR: vulnerable API response exposing the other dummy account's sample data. ![image alt]()
