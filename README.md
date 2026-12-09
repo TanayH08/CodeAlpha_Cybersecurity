@@ -368,21 +368,21 @@ certification of application security.
 
 
   
--   Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7abe22259c27a1c81c5966c9e2998a0f321f8d3c/T3_XSS_Vulnerable.png)
+- Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7abe22259c27a1c81c5966c9e2998a0f321f8d3c/T3_XSS_Vulnerable.png)
  Reflected XSS: the same payload displayed as text on the secure  page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/0474c9ea1ef7cbfc8318ae2f13610df64c9bfac8/T3_XSS_Secure.png)
 
 
--    IDOR: second dummy account viewing the first account's profile
-    through the vulnerable route.
- IDOR: secure route returning HTTP 403 Forbidden.
+- IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt] ()
+     
+ IDOR: secure route returning HTTP 403 Forbidden. ![image alt]()
 
 
--   **Evidence** API IDOR: vulnerable API response exposing the other dummy
-    account's sample data.
--   **Evidence** API IDOR: secure API route denying access.
+- API IDOR: vulnerable API response exposing the other dummy account's sample data. ![image alt]()
+
+- API IDOR: secure API route denying access. ![image alt]()
 
 
--   **Evidence** Source-code evidence: vulnerable and secure implementations,
+- Source-code evidence: vulnerable and secure implementations,
     with relevant lines visible.
 
 **Evidence handling:** Use only dummy accounts and local test data. Crop
