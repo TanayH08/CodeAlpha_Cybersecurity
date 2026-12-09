@@ -369,8 +369,7 @@ certification of application security.
 
 -   **Evidence**
 -   Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7abe22259c27a1c81c5966c9e2998a0f321f8d3c/T3_XSS_Vulnerable.png)
--   **Evidence** Reflected XSS: the same payload displayed as text on the secure
-    page.  [image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/0474c9ea1ef7cbfc8318ae2f13610df64c9bfac8/T3_XSS_Secure.png)
+-   **Evidence** Reflected XSS: the same payload displayed as text on the secure  page.  [image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/0474c9ea1ef7cbfc8318ae2f13610df64c9bfac8/T3_XSS_Secure.png)
 
 
 -   **Evidence** IDOR: second dummy account viewing the first account's profile
