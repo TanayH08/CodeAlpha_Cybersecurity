@@ -377,13 +377,16 @@ certification of application security.
  IDOR: secure route returning HTTP 403 Forbidden. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/3d777b3f7ad3af82d722b15e535f195f680f6599/T3_IDOR_Secure_Bob.png)
 
 
-- API IDOR: vulnerable API response exposing the other dummy account's sample data. ![image alt]()
-
-- API IDOR: secure API route denying access. ![image alt]()
 
 
-- Source-code evidence: vulnerable and secure implementations,
-    with relevant lines visible.
+- Project Directory Listing: ![image alt]()
+
+
+-Project File Listing: ![image alt]()
+
+
+-Project Structure: ![image alt]()
+    
 
 **Evidence handling:** Use only dummy accounts and local test data. Crop
 screenshots to show the relevant application result, while retaining
