@@ -379,13 +379,13 @@ certification of application security.
 
 
 
-- Project Directory Listing: ![image alt]()
+- Project Directory Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/e5645714c733805642dc6e67e20740c3d89c607d/Project%20directory%20listing.png)
 
 
--Project File Listing: ![image alt]()
+- Project File Listing: ![image alt]()
 
 
--Project Structure: ![image alt]()
+- Project Structure: ![image alt]()
     
 
 **Evidence handling:** Use only dummy accounts and local test data. Crop
