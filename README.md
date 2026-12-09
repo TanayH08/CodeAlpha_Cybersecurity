@@ -361,8 +361,8 @@ Before submitting the report, add genuine screenshots from your own
 local lab. Do not fabricate or recreate evidence.
 
 -   **Evidence** 
-      - Vulnerable: 
-      - Secure: 
+      - Vulnerable: ![imag alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/57303bbb04e5993035abf9ccac7a1d5c101cf56c/T3_SQLi_Vulnerable_Injection.png)
+      - Secure: ![image alt](
      SQL Injection: vulnerable search showing all four sample products after the test input.
     products after the test input.
 -   **Evidence** SQL Injection: secure search showing no matching products for
@@ -385,7 +385,6 @@ enough context to identify the endpoint or test case. Do not expose real
 credentials, personal information, session cookies, or secret keys.
 
 ## Appendix B: Assessment Limitations
-
 -   Testing was performed against a local educational application.
 -   Only the reviewed source files and endpoints are covered by this
     report.
