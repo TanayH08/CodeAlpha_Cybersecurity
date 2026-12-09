@@ -391,7 +391,7 @@ certification of application security.
 - Project File Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/8fd1691e42cdc8277322cafc356df6aa9300e88e/Project%20file%20listing.png)
 
 
-- Project Structure: ![image alt]()
+- Project Structure: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/1253494fef703e70ec8b7c2a9a1ed48cfe8e655d/project%20str..png)
     
 
 **Evidence handling:** Use only dummy accounts and local test data. Crop
