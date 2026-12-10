@@ -359,9 +359,10 @@ certification of application security.
 
    
 -   SQL Injection: vulnerable search showing all four sample
-    products after the test input. ![imag alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/57303bbb04e5993035abf9ccac7a1d5c101cf56c/T3_SQLi_Vulnerable_Injection.png)
+    products after the test input. ![imag alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_SQLi_Vulnerable_Injection.png)
    SQL Injection: secure search showing no matching products for
-    the same input. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/c084b36e0c6e44024a37691d04ad132e3ee1380b/T3_SQLi_Secure_Injection.png)
+    the same input. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_SQLi_Secure_Injection.png
+)
 
 
 
@@ -369,8 +370,9 @@ certification of application security.
   
 
 
-- Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7abe22259c27a1c81c5966c9e2998a0f321f8d3c/T3_XSS_Vulnerable.png)
- Reflected XSS: the same payload displayed as text on the secure  page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/0474c9ea1ef7cbfc8318ae2f13610df64c9bfac8/T3_XSS_Secure.png)
+- Reflected XSS: harmless alert appearing on the vulnerable page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_XSS_Vulnerable.png)
+
+ Reflected XSS: the same payload displayed as text on the secure  page. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_XSS_Secure.png)
 
 
 
@@ -378,20 +380,20 @@ certification of application security.
 
 
 
-- IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/7ee1c0df72d495913b1d801329b7392b727ab487/T3_IDOR_Vulnerable_Bob.png)
+- IDOR: second dummy account viewing the first account's profile through the vulnerable route. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_IDOR_Vulnerable_Bob.png)
      
- IDOR: secure route returning HTTP 403 Forbidden. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/3d777b3f7ad3af82d722b15e535f195f680f6599/T3_IDOR_Secure_Bob.png)
+ IDOR: secure route returning HTTP 403 Forbidden. ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/T3_IDOR_Secure_Bob.png)
 
 
 
 
-- Project Directory Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/e5645714c733805642dc6e67e20740c3d89c607d/Project%20directory%20listing.png)
+- Project Directory Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/Project%20directory%20listing.png)
 
 
-- Project File Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/8fd1691e42cdc8277322cafc356df6aa9300e88e/Project%20file%20listing.png)
+- Project File Listing: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/Project%20file%20listing.png)
 
 
-- Project Structure: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/1253494fef703e70ec8b7c2a9a1ed48cfe8e655d/project%20str..png)
+- Project Structure: ![image alt](https://github.com/TanayH08/CodeAlpha_Cybersecurity/blob/282af8cddbbc82cfd72274f14d36a33fc323125c/Screenshots/project%20str..png)
     
 
 **Evidence handling:** Use only dummy accounts and local test data. Crop
